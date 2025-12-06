@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif; /* Fonte padrão */
+  background-color: #f8f8f8; /* Fundo levemente cinza */
+  color: #333;
+  min-height: 100vh;
+}
+
+/* --- 2. CSS DA GRADE (MENU PAGE) --- */
+/* Estes estilos organizam os cards na página MenuPage.jsx */
+
+.menu-page-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.menu-page-container h2 {
+    margin-bottom: 30px;
+    color: #212121;
+    font-size: 2em;
+}
+
+.card-grid {
+  /* O Flexbox é a base da nossa organização em grade */
+  display: flex; 
+  /* Permite que os cards "quebrem" para a próxima linha em telas menores */
+  flex-wrap: wrap; 
+  /* Centraliza o grupo de cards na página */
+  justify-content: center; 
+  /* Espaço entre os cards */
+  gap: 30px; 
+  /* Margem para não colar na lateral */
+  padding: 0 15px; 
+}
